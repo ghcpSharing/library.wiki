@@ -1,7 +1,21 @@
 
-GitHub Copilot 提供多种订阅模式，适合不同类型的用户和组织需求。本指南详细介绍各种版本的区别、激活流程和使用步骤。
+# GitHub Copilot 激活使用完全指南
 
-## 📋 版本对比一览
+> 🤖 **AI编程时代已来临！** GitHub Copilot 作为全球领先的AI编程助手，正在革命性地改变开发者的编码体验。
+
+## 🌟 为什么选择 GitHub Copilot？
+
+**GitHub Copilot** 不仅仅是一个代码补全工具，它是您的智能编程伙伴：
+
+- ⚡ **效率提升**：减少 40-60% 的重复编码工作
+- 🧠 **智能建议**：基于数十亿行代码训练的AI模型
+- 🌐 **多语言支持**：支持 JavaScript、Python、Java、C++ 等主流编程语言
+- 🔧 **多IDE集成**：VS Code、IntelliJ、Visual Studio 等
+- 💬 **沉浸式编程**：Copilot 让编程变得更加高效与快乐
+
+无论您是个人开发者、创业团队，还是企业级组织，GitHub Copilot 都有适合您的订阅计划。本指南将详细介绍各版本的功能特性、激活流程和最佳实践，帮助您快速上手并充分发挥 AI 编程的威力。
+
+## 📋 版本对比一览 
 
 ### 🆓 GitHub Copilot Free
 - **适用对象**：个人开发者（无组织或企业访问权限）
@@ -35,6 +49,8 @@ GitHub Copilot 提供多种订阅模式，适合不同类型的用户和组织�
   - 最顶级的模型
   - 企业级知识库集成
   - 代码 Review 规则配置
+
+具体完整文档请参考 [GitHub Copilot 订阅模式比较](https://docs.github.com/en/copilot/get-started/plans#comparing-copilot-plans)。
 
 ## 🎯 GitHub Enterprise Managed Users (EMU) 说明
 
@@ -163,6 +179,8 @@ gh auth login
 # 验证 Copilot 访问
 gh copilot --help
 ```
+
+更多 IDE 中开启 GitHub Copilot 的方法，请参考 [GitHub Copilot 安装指南](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-extension)。
 
 ### 网络配置（企业环境）
 
