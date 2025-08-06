@@ -1,6 +1,3 @@
-
-# GitHub Copilot 激活使用完全指南
-
 > 🤖 **AI编程时代已来临！** GitHub Copilot 作为全球领先的AI编程助手，正在革命性地改变开发者的编码体验。
 
 ## 🌟 为什么选择 GitHub Copilot？
